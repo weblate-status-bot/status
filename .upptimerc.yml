@@ -137,10 +137,6 @@ sites:
     url: https://wl.teamhero.de/
     icon: https://s.weblate.org/cdn/logo-32.png
     headers: *monitoring_headers
-  - name: webit Weblate
-    url: https://webit.weblate.cloud/
-    icon: https://s.weblate.org/cdn/logo-32.png
-    headers: *monitoring_headers
   - name: Schiller Weblate
     url: https://translate.schiller.fr/
     icon: https://s.weblate.org/cdn/logo-32.png
